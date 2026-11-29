@@ -355,7 +355,6 @@ header{background:var(--berry);border-bottom:0;color:var(--paper);backdrop-filte
 <header>
   <nav class="nav">
     <a href="#" class="logo" aria-label="Inicio">
-      <span class="logo-mark">N</span>
       <span><b>Taller de Nochebuena</b><small>Colección Navidad 2026</small></span>
     </a>
     <div class="nav-actions">
@@ -380,8 +379,8 @@ header{background:var(--berry);border-bottom:0;color:var(--paper);backdrop-filte
 
 <section class="infobar">
   <div><b>$100.000</b>Pedido mínimo, podés combinar productos</div>
-  <div><b>Entrega a domicilio</b>No hacemos envíos por correo</div>
-  <div><b>Seña del 30%</b>Transferencia o efectivo</div>
+  <div><b>Entrega a domicilio</b>Sin cargo en Pilar. Resto de AMBA a coordinar, con el costo a cargo del comprador</div>
+  <div><b>Seña del 40%</b>Transferencia o efectivo</div>
 </section>
 <p class="wa-only"><b>Los pedidos se hacen únicamente por WhatsApp.</b> Armá tu pedido y lo enviás por el chat.</p>
 
@@ -408,7 +407,7 @@ header{background:var(--berry);border-bottom:0;color:var(--paper);backdrop-filte
   <div class="wa-end">
     <div>
       <h3>Los pedidos se realizan únicamente por WhatsApp</h3>
-      <p>Armá tu pedido (mínimo $100.000), enviálo por el chat y coordinamos la seña del 30% y la entrega a domicilio.</p>
+      <p>Armá tu pedido (mínimo $100.000), enviálo por el chat y coordinamos la seña del 40% y la entrega a domicilio.</p>
     </div>
     <a class="btn btn-wa wa-link" target="_blank" rel="noopener">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
@@ -420,10 +419,10 @@ header{background:var(--berry);border-bottom:0;color:var(--paper);backdrop-filte
       <p><b>Atención</b><br>Lunes a sábado · 9 a 20 h<br>Pedidos únicamente por WhatsApp</p>
     </div>
     <div>
-      <p><b>Entregas</b><br>A domicilio<br>No realizamos envíos por correo</p>
+      <p><b>Entregas</b><br>A domicilio, sin cargo en Pilar<br>Resto de AMBA a coordinar,<br>con el costo a cargo del comprador</p>
     </div>
     <div>
-      <p><b>Pagos</b><br>Seña del 30%<br>Transferencia o efectivo</p>
+      <p><b>Pagos</b><br>Seña del 40%<br>Transferencia o efectivo</p>
     </div>
   </div>
   <div class="copy"><span>© 2026 Taller de Nochebuena</span><span>Precios en pesos argentinos (ARS)</span></div>
@@ -485,79 +484,79 @@ const PRODUCTS = [
     imgs:["img/07-adornos-colores.webp"], badge:["Para el arbolito","gold"], stock:64,
     meds:[["Papá Noel","6,6 × 8,3 × 0,4"],["Copo de nieve","6,7 × 8,4 × 0,4"],["Vela","6,3 × 7,7 × 0,4"],["Arbolito","6,0 × 8,5 × 0,4"],["Adorno de corazón","5,6 × 7,4 × 0,4"],["Bastón","5,1 × 7,9 × 0,4"],["Bota","6,4 × 7,7 × 0,4"]],
     feats:["Livianos y resistentes","Listos para colgar","4 colores"],
-    vars:[{l:"Set × 7",p:12400}] },
+    vars:[{l:"Set × 7",p:12900}] },
 
   { id:"estrellas", cat:"deco", name:"Trío de estrellas Nórdicas",
     desc:"Tres estrellas blancas en distintos tamaños para vestir la repisa, el aparador o la mesa ratona con un estilo limpio y escandinavo.",
     imgs:["img/13-estrellas.webp"], badge:["Estilo nórdico","gold"], stock:30,
     meds:[["Grande","9,4 × 9,0 × 1,4"],["Mediana","7,5 × 7,2 × 1,4"],["Chica","4,7 × 4,5 × 1,4"]],
     feats:["3 tamaños","Se paran solas","Blanco"],
-    vars:[{l:"Trío",p:6900}] },
+    vars:[{l:"Trío",p:7700}] },
 
   { id:"esquinero", cat:"pared", name:"Esquinero “Trineo Mágico”",
     desc:"Silueta negra para el marco de la puerta: Papá Noel en su trineo, renos al vuelo, duendes y el arbolito con el Merry Christmas. El adorno que todos fotografían.",
     imgs:["img/03-esquinero-trineo.webp"], stock:9,
     meds:[["Pieza completa","22,1 × 23,1 × 0,3"]],
     feats:["Calado detallado","Se fija con cinta doble faz (no incluida)"],
-    vars:[{l:"Negro",p:10500}] },
+    vars:[{l:"Negro",p:12200}] },
 
   { id:"servilleteros-glitter", cat:"mesa", name:"Servilleteros Rojos × 6",
     desc:"Muñeco de nieve, estrella, Papá Noel, regalo y dos renos. Cada invitado con su servilleta distinta.",
     imgs:["img/10-servilleteros-rojos.webp"], badge:["Para la cena del 24","green"], stock:40,
     meds:[["Ciervo","5,2 × 11,3 × 0,3"],["Cara de ciervo","6,7 × 10,4 × 0,3"],["Estrella","7,3 × 10,9 × 0,3"],["Muñeco de nieve","5,4 × 10,6 × 0,3"],["Papá Noel","5,1 × 10,3 × 0,3"],["Regalo","5,5 × 10,2 × 0,3"]],
     feats:["6 diseños distintos","Filamento rojo","Reutilizables"],
-    vars:[{l:"Set × 6",p:13500}] },
+    vars:[{l:"Set × 6",p:12900}] },
 
   { id:"duendes", cat:"deco", name:"Duendes de la Suerte × 4",
     desc:"Cuatro gnomos en silueta con gorros a lunares, rayas y corazones: uno brinda, otro trae un chanchito, otro un trébol. Perfectos para Navidad y Año Nuevo.",
     imgs:["img/05-duendes.webp"], badge:["Navidad + Año Nuevo","gold"], stock:18,
     meds:[["Con estrellitas","10,3 × 12,7 × 0,2"],["Con chancho","7,9 × 14,9 × 0,2"],["Con flores","6,5 × 14,6 × 0,2"],["Con botella y copa","8,3 × 13,3 × 0,2"]],
     feats:["Base incluida","Negro"],
-    vars:[{l:"Set × 4",p:11400}] },
+    vars:[{l:"Set × 4",p:12000}] },
 
   { id:"posavasos", cat:"mesa", name:"Posavasos Polo Norte", unit:true,
     desc:"Posavasos negros con relieve, en cuatro diseños: Papá Noel, el reno, el muñeco de nieve y el arbolito. El precio es por unidad.",
     imgs:["img/09-posavasos.webp"], badge:["Ideal para regalar",""], stock:35,
     meds:[["Los 4 diseños","9 × 9 × 0,4"]],
     feats:["Con relieve","Precio por unidad"],
-    vars:[{l:"Unidad",p:8900}] },
+    vars:[{l:"Unidad",p:9500}] },
 
   { id:"bandejas", cat:"mesa", name:"Bandejas de Pino x 2",
     desc:"Bandejitas decorativas con forma de pino para decorar la mesa o guardar llaves, velas y adornos. Se apilan y combinan en rojo y verde.",
     imgs:["img/12-bandejas-golosinas.webp","img/11-bandejas-pino-a.webp"], wide:true, badge:["Apilables","green"], stock:50,
     meds:[["Cada bandeja","10,5 × 14,2 × 2,1"]],
     feats:["Apilables","Rojo o verde"],
-    vars:[{l:"Dos verdes",p:11300},{l:"Dos rojas",p:11300},{l:"Una verde y una roja",p:11300}] },
+    vars:[{l:"Dos verdes",p:10400},{l:"Dos rojas",p:10400},{l:"Una verde y una roja",p:10400}] },
 
   { id:"trio-pinos", cat:"deco", name:"Tríos de Pinos",
     desc:"Tres árboles de trazo negro con su base. Decoración minimalista que queda bien todo diciembre en un estante o escritorio.",
     imgs:["img/02-trio-pinos.webp"], badge:["Minimalista","green"], stock:15,
     meds:[["Set completo","16,0 × 15,3 × 0,3"]],
     feats:["Negro","Base incluida"],
-    vars:[{l:"Negro",p:7200}] },
+    vars:[{l:"Negro",p:9000}] },
 
   { id:"vinilos", cat:"pared", name:"Adornos Colgantes x 5",
     desc:"Kit de 5 adornos para ventanas y vidrios: estrella, reno, muñeco de nieve, campanita y más. No incluye la tira para colgar. La foto muestra los diseños disponibles. El kit trae 5.",
     imgs:["img/01-adornos-colgantes.webp"], thumb:"img/01-adornos-ventana.webp", wide:true, stock:45,
     meds:[["Regalo","18,4 × 11,6 × 0,1"],["Muñeco de nieve","19,5 × 12,7 × 0,1"],["Cara de reno","19,2 × 12,0 × 0,1"],["Estrella","16,3 × 12,3 × 0,1"],["Arbolito","18,0 × 8,7 × 0,1"],["Bola","15,2 × 8,5 × 0,1"],["Campana","8,1 × 11,9 × 0,1"],["Dulce (bastón)","8,1 × 15,0 × 0,1"],["Cara de Papá Noel","13,7 × 8,1 × 0,1"],["Ángel","8,1 × 12,7 × 0,1"]],
     feats:["Para vidrio o pared","Sin tira para colgar"],
-    vars:[{l:"Negro",p:24000},{l:"Blanco",p:24000}] },
+    vars:[{l:"Negro",p:23500},{l:"Blanco",p:23500}] },
 
   { id:"servilleteros-calados", cat:"mesa", name:"Servilleteros Calados",
     desc:"Estrella, casita de jengibre o pino con calado tipo encaje. Un detalle blanco que se destaca sobre servilletas rojas.",
     imgs:["img/06-servilleteros-calados.webp"], badge:["3 diseños para elegir","gold"], stock:12,
     feats:["Calado tipo encaje","3 diseños","Blanco"],
-    vars:[{l:"Estrella",p:25400,m:"11,8 × 16,0 × 2,8"},{l:"Casita de jengibre",p:27600,m:"14,5 × 16,0 × 2,8"},{l:"Pino",p:23900,m:"16,0 × 16,7 × 2,8"}] },
+    vars:[{l:"Estrella",p:24700,m:"11,8 × 16,0 × 2,8"},{l:"Casita de jengibre",p:27600,m:"14,5 × 16,0 × 2,8"},{l:"Pino",p:23900,m:"16,0 × 16,7 × 2,8"}] },
 
   { id:"reno", cat:"mesa", name:"Servilletero Reno x 4",
     desc:"Anillos con astas de reno en verde petróleo. Simples, distintos y con mucha onda para una mesa moderna.",
     imgs:["img/04-servilletero-reno.webp"], stock:6,
     meds:[["Cada servilletero","8,9 × 8,0 × 0,7"]],
     feats:["Verde petróleo","Livianos","Limpiar con paño húmedo"],
-    vars:[{l:"Set × 4",p:11100}] },
+    vars:[{l:"Set × 4",p:10700}] },
 ];
 
-const MIN_ORDER = 100000, DEPOSIT = 0.30;
+const MIN_ORDER = 100000, DEPOSIT = 0.40;
 
 /* ========================================================= */
 const $ = s => document.querySelector(s);
@@ -717,8 +716,8 @@ function renderCart(){
       </div>`).join("");
     $("#dFoot").innerHTML = `
       <div class="tot big"><span>Total del pedido</span><span>${money(t.sub)}</span></div>
-      <div class="tot"><span>Seña del 30%</span><span>${money(t.deposit)}</span></div>
-      <p class="pay-note">Entrega a domicilio. La seña se abona por transferencia o en efectivo.</p>
+      <div class="tot"><span>Seña del 40%</span><span>${money(t.deposit)}</span></div>
+      <p class="pay-note">Entrega a domicilio sin cargo en Pilar. Resto de AMBA a coordinar, con el costo a cargo del comprador. La seña se abona por transferencia o en efectivo.</p>
       <button class="checkout" id="toForm" ${t.missing?"disabled":""}>${t.missing?`Faltan ${money(t.missing)} para el mínimo`:"Continuar para pedir por WhatsApp →"}</button>`;
   }
   if(step==="form"){
@@ -742,7 +741,7 @@ function renderCart(){
         <div class="gift-anim"><div class="star">⭐</div><div class="box"></div><div class="lid"></div></div>
         <h4>¡Gracias, ${o.name.split(" ")[0]}!<br>Tu pedido está listo para enviar.</h4>
         <span class="order">${o.id}</span>
-        <p>Se abrió WhatsApp con tu pedido por <b>${money(o.total)}</b>. Enviá el mensaje y coordinamos la seña del 30% (<b>${money(o.deposit)}</b>, ${o.pay.toLowerCase()}) y la entrega a domicilio 🎄</p>
+        <p>Se abrió WhatsApp con tu pedido por <b>${money(o.total)}</b>. Enviá el mensaje y coordinamos la seña del 40% (<b>${money(o.deposit)}</b>, ${o.pay.toLowerCase()}) y la entrega a domicilio 🎄</p>
         <p style="font-size:.85rem;opacity:.7">¿No se abrió? Tocá el botón de abajo.</p>
         <a class="wa" href="${o.wa}" target="_blank" rel="noopener">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>
@@ -770,7 +769,7 @@ function renderFormFoot(){
   const t = totals();
   $("#dFoot").innerHTML = `
     <div class="tot big"><span>Total del pedido</span><span>${money(t.sub)}</span></div>
-    <div class="tot"><span>Seña del 30%</span><span>${money(t.deposit)}</span></div>
+    <div class="tot"><span>Seña del 40%</span><span>${money(t.deposit)}</span></div>
     <button class="checkout" id="confirm" style="background:#25d366;color:#06361a">Enviar pedido por WhatsApp</button>`;
 }
 
@@ -790,8 +789,9 @@ Pedido: ${id}
 ${lines}
 
 *TOTAL DEL PEDIDO: ${money(t.sub)}*
-Seña del 30%: ${money(t.deposit)} (${payMethod.toLowerCase()})
+Seña del 40%: ${money(t.deposit)} (${payMethod.toLowerCase()})
 Entrega a domicilio: ${a.value.trim()}
+(Sin cargo en Pilar. Resto de AMBA a coordinar, con el costo a cargo del comprador)
 
 Nombre: ${n.value.trim()}
 

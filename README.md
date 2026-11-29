@@ -3,8 +3,8 @@
 Catálogo web estático de adornos navideños para pedidos por cantidad.
 
 - Pedido mínimo: $100.000 (se pueden combinar productos)
-- Seña del 30% (transferencia o efectivo)
-- Entrega a domicilio, sin envíos por correo
+- Seña del 40% (transferencia o efectivo)
+- Entrega a domicilio sin cargo en Pilar; resto de AMBA a coordinar, con el costo a cargo del comprador
 - Los pedidos se hacen únicamente por WhatsApp
 
 ## Archivos
